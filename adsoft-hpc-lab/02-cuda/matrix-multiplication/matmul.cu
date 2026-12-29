@@ -1,7 +1,7 @@
 #include <iostream>
 #include <cuda_runtime.h>
 
-#define N 1024;
+#define N 1024
 
 __global__ void matmul(
     const float *A,
@@ -46,7 +46,7 @@ int main() {
   cudaMemcpy(d_B, h_B, bytes, cudaMemcpyHostToDevice);
 
   dim3 threads(16, 16);
-  dim3 blocks (
+  dim3 blocks(
 	(N + 15) / 16,
 	(N + 15) / 16
   );
@@ -56,7 +56,7 @@ int main() {
   cudaEventCreate(&stop);
   cudaEventRecord(start);
 
-  matmul<<<blocks, threads>>> (d_A, d_B, d_C, N);
+  matmul<<<blocks, threads>>>(d_A, d_B, d_C, N);
   
   cudaEventRecord(stop);
   cudaEventSynchronize(stop);
