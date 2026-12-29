@@ -1,0 +1,16 @@
+NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
+loop0    7:0    0 241.4M  1 loop /snap/gnome-3-38-2004/70
+loop1    7:1    0   548K  1 loop /snap/gnome-logs/106
+loop2    7:2    0   704K  1 loop /snap/gnome-characters/726
+loop3    7:3    0  55.4M  1 loop /snap/core18/2128
+loop4    7:4    0  61.8M  1 loop /snap/core20/1081
+loop5    7:5    0   2.5M  1 loop /snap/gnome-system-monitor/163
+loop6    7:6    0   219M  1 loop /snap/gnome-3-34-1804/72
+loop7    7:7    0  32.3M  1 loop /snap/snapd/12883
+loop8    7:8    0  65.1M  1 loop /snap/gtk-common-themes/1515
+loop9    7:9    0   2.5M  1 loop /snap/gnome-calculator/884
+sda      8:0    0 223.6G  0 disk 
+└─sda1   8:1    0 223.6G  0 part /
+sdb      8:16   0 465.8G  0 disk 
+└─sdb1   8:17   0 465.8G  0 part 
+sr0     11:0    1  1024M  0 rom  
